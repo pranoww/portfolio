@@ -371,6 +371,15 @@ export default function GrayCatOverlay() {
     return lastNapLineRef.current;
   }
 
+  // "Ask me more" buttons elsewhere on the page ("simbha:open-chat" event) act like a click on the cat, but never close the chat
+  useEffect(() => {
+    function openChatFromPage() {
+      if (!isChatOpenRef.current) handleCatClick();
+    }
+    window.addEventListener("simbha:open-chat", openChatFromPage);
+    return () => window.removeEventListener("simbha:open-chat", openChatFromPage);
+  });
+
   // Clicking the cat: pops his bubble mid-nap, wakes him once the nap is over, otherwise opens or closes the chat
   function handleCatClick() {
     if (isChatOpen) return closeChat();

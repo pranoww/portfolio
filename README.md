@@ -22,7 +22,9 @@ Hand-built with Next.js and three.js, backed by a small FastAPI + PostgreSQL ser
 
 - **3D business card.** The hero card flips on click to a code-editor view of `pranav.py`, over layered animated waves.
 - **"What I build" story.** On desktop the section pins while you scroll and swaps between four live demos (a responsive app, an API request log, an AI chat and a page-speed checklist). On phones it becomes a swipeable carousel.
-- **Voxel room.** "A bit about me" is a full-screen three.js room with numbered hotspots; the camera flies to each object. Desktop and tablet only, so phones never load the scene.
+- **Selected work as a bento grid.** RepForge, the live project, spans the top with desktop and phone screenshots; jobscout and Skin Care AI sit side by side below. Plain HTML and CSS, no 3D.
+- **My journey, told by Simbha.** The cat narrates the path from data analytics to full-stack developer as a chat that builds up as you scroll, with a detail card under each step and a button that opens his real chat.
+- **A bit about me.** A light bento grid of small cards (day job, learning, weekends, languages, a typical day). Opening the cat bed card sends Simbha running to it.
 - **Simbha, the site's cat.** A voxel gray cat lives in the corner: he walks, peeks, chases a mouse he never catches, and has opinions when you click him. Visitors can pause him.
 - **Paper-plane contact form.** On send, the form crumples into a 3D paper ball, lands on a paper plane and flies off leaving a white wave trail. If sending fails, the paper smooths back into the form with nothing lost.
 - **Real backend.** Messages are validated, rate-limited, stored in PostgreSQL and emailed on through Resend.
@@ -30,11 +32,11 @@ Hand-built with Next.js and three.js, backed by a small FastAPI + PostgreSQL ser
 
 ## Screenshots
 
-| What I build | A bit about me |
+| Selected work | What I build |
 |---|---|
-| ![What I build section](.github/screenshots/build.webp) | ![3D room](.github/screenshots/about.webp) |
-| **Selected work** | **Contact** |
-| ![Selected work](.github/screenshots/work.webp) | ![Contact section](.github/screenshots/contact.webp) |
+| ![Selected work](.github/screenshots/work.webp) | ![What I build section](.github/screenshots/build.webp) |
+| **Contact** | |
+| ![Contact section](.github/screenshots/contact.webp) | |
 
 <p align="center"><img src=".github/screenshots/mobile.webp" alt="Phone layout: hero and the swipeable What I build carousel" width="520"></p>
 
@@ -43,7 +45,7 @@ Hand-built with Next.js and three.js, backed by a small FastAPI + PostgreSQL ser
 | Area | Tools |
 |---|---|
 | Frontend | Next.js 16 (App Router), React 19, JavaScript, Tailwind CSS 4 |
-| 3D and motion | three.js, Lenis smooth scrolling, CSS and canvas animation |
+| 3D and motion | three.js (business card, cat, paper plane), CSS and canvas animation |
 | Backend | Python, FastAPI, psycopg 3 with a connection pool, Pydantic settings |
 | Database | PostgreSQL |
 | Email | Resend API |
@@ -68,10 +70,10 @@ Browser ── Next.js site (static pages, three.js scenes)
 .
 ├── src/
 │   ├── app/            # layout, page, metadata, sitemap, robots, icons, share image
-│   ├── components/     # one folder per section: hero, work, build, experience, about, contact, cat, layout, ui
+│   ├── components/     # one folder per section: hero, work, band, build, journey, about, contact, cat, layout, ui
 │   ├── content/        # all site copy and data in one place (siteContent.js, siteMetadata.js)
 │   ├── hooks/          # small shared React hooks
-│   └── three/          # three.js models and animations (cat, room, paper plane)
+│   └── three/          # three.js models and animations (cat, paper plane)
 ├── backend/
 │   ├── app/            # FastAPI app: settings, database, contact schema, routes, email
 │   └── tests/          # pytest suite against a real test database

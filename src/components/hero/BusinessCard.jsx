@@ -87,12 +87,12 @@ export default function BusinessCard() {
               Pranav<br />Lande
             </p>
             <p className="mt-2 text-[#dfe3ff]">{profile.role}</p>
-            <div className="mt-[18px] flex items-center justify-between border-t border-white/20 pt-3.5 font-mono text-xs text-[#dfe3ff]">
-              <span className="inline-flex items-center gap-2">
-                <span aria-hidden="true" className="size-2 animate-[pulse-lime_2s_ease-out_infinite] rounded-full bg-lime" />
+            <div className="mt-[18px] flex flex-wrap items-center justify-between gap-x-3 gap-y-1 border-t border-white/20 pt-3.5 font-mono text-xs text-[#dfe3ff]">
+              <span className="inline-flex items-center gap-2 whitespace-nowrap">
+                <span aria-hidden="true" className="size-2 shrink-0 animate-[pulse-lime_2s_ease-out_infinite] rounded-full bg-lime" />
                 {profile.location} · <span data-testid="mumbai-clock">{mumbaiTime}</span> IST
               </span>
-              <span>Flip ↻</span>
+              <span className="whitespace-nowrap">Flip ↻</span>
             </div>
           </div>
 

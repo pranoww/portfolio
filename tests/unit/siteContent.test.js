@@ -1,16 +1,14 @@
 import * as siteContent from '@/content/siteContent';
 
-test('lists the two personal projects in order', () => {
-  expect(siteContent.projectList.map(project => project.slug)).toEqual(['jobscout', 'skin-care-ai']);
-  expect(siteContent.projectList[0].githubUrl).toBe('https://github.com/pranoww/jobscout');
-});
-
-test('room objects follow the dot order', () => {
-  expect(siteContent.roomObjectList.map(roomObject => roomObject.label)).toEqual(['Based in', 'Day job', 'Learning now', 'Studied', 'Weekends', 'Cat bed']);
+test('lists the three personal projects in order, RepForge featured', () => {
+  expect(siteContent.projectList.map(project => project.slug)).toEqual(['repforge', 'jobscout', 'skin-care-ai']);
+  expect(siteContent.projectList[1].githubUrl).toBe('https://github.com/pranoww/jobscout');
+  expect(siteContent.projectList.filter(project => project.isFeatured).map(project => project.slug)).toEqual(['repforge']);
 });
 
 test('the cat name only appears in the rare name lines and his own chat', () => {
-  const { grayCatLines, simbhaChat, ...everythingElse } = siteContent;
+  // Besides his own chat, only the journey (which he narrates) names him
+  const { grayCatLines, simbhaChat, journey, ...everythingElse } = siteContent;
   expect(simbhaChat.title).toMatch(/Simbha/);
   const { name: nameLines, ...otherLines } = grayCatLines;
   expect(JSON.stringify(everythingElse)).not.toMatch(/Simbha/);

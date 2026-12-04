@@ -6,14 +6,20 @@ beforeEach(() => {
   globalThis.IntersectionObserver = class { observe() {} disconnect() {} };
 });
 
-test('each project card links its case study and GitHub to the repo', () => {
+test('RepForge is the featured card, with its live app and both screenshots', () => {
   render(<SelectedWorkSection />);
-  const jobscoutCard = screen.getByRole('article', { name: 'jobscout' });
-  within(jobscoutCard).getAllByRole('link').forEach(link => {
-    expect(link).toHaveAttribute('href', 'https://github.com/pranoww/jobscout');
-    expect(link).toHaveAttribute('target', '_blank');
-  });
-  expect(within(jobscoutCard).getByRole('link', { name: 'Read the case study' })).toBeInTheDocument();
+  const repforgeCard = screen.getByRole('article', { name: 'RepForge' });
+  expect(within(repforgeCard).getByRole('link', { name: 'Open the app' })).toHaveAttribute('href', 'https://repforge-khgz.vercel.app');
+  expect(within(repforgeCard).getByRole('link', { name: 'Code on GitHub' })).toHaveAttribute('href', 'https://github.com/pranoww/repforge');
+  expect(within(repforgeCard).getAllByRole('img')).toHaveLength(2);
+});
+
+test('the other cards link only to their GitHub repo, in a new tab', () => {
+  render(<SelectedWorkSection />);
+  const jobscoutLinkList = within(screen.getByRole('article', { name: 'jobscout' })).getAllByRole('link');
+  expect(jobscoutLinkList).toHaveLength(1);
+  expect(jobscoutLinkList[0]).toHaveAttribute('href', 'https://github.com/pranoww/jobscout');
+  expect(jobscoutLinkList[0]).toHaveAttribute('target', '_blank');
 });
 
 test('jobscout shows its screenshot and Skin Care AI shows its chat preview', () => {

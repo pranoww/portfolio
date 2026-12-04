@@ -153,7 +153,7 @@ export default function SimbhaChat({ isOpen, onClose, freshStart = null }) {
         </div>
       </header>
 
-      <div ref={messageListRef} aria-live="polite" data-lenis-prevent className="flex min-h-[120px] flex-1 flex-col gap-2.5 overflow-y-auto overscroll-contain px-4 pb-4">
+      <div ref={messageListRef} aria-live="polite" className="flex min-h-[120px] flex-1 flex-col gap-2.5 overflow-y-auto overscroll-contain px-4 pb-4">
         <p className="max-w-[88%] self-start rounded-[14px_14px_14px_4px] bg-white px-3.5 py-2.5 font-mono text-[13px] leading-snug text-ink">{openingLine}</p>
         {messageList.map((message, index) => (
           message.role === "user" ? (

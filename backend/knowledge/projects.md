@@ -1,6 +1,25 @@
 # Personal projects
 
-Pranav built two personal products on his own time, end to end: jobscout (a job-hunting assistant) and Skin Care AI (a voice skin-care assistant). He did the product idea, the interface, the API and the database for both, and both are public on his GitHub. Neither is deployed publicly as a live service yet. He also built this portfolio and Simbha, its chatbot.
+Pranav built three personal products on his own time, end to end: RepForge (a gym workout tracker), jobscout (a job-hunting assistant) and Skin Care AI (a voice skin-care assistant). He did the product idea, the interface, the API and the database for all three, and all three are public on his GitHub. RepForge is deployed and live; jobscout and Skin Care AI are not deployed publicly yet. He also built this portfolio and Simbha, its chatbot.
+
+## RepForge
+
+RepForge is a mobile-first gym workout and body progress tracker, built for the short gap between sets: one hand, no time to type.
+
+Why he built it: he wanted a workout log that is faster than a notes app at the gym, and progress charts that actually answer "am I getting stronger?".
+
+What it does (all built and working, live at repforge-khgz.vercel.app):
+- Logs workouts set by set (weight and reps), with last session's numbers already filled in for each exercise.
+- Repeats a previous workout in one tap, with steppers, quick picks and a rest timer to keep typing to a minimum.
+- Detects personal records automatically: heaviest weight, most reps, best estimated one-rep max and highest volume.
+- Analytics: weekly volume, sets per body part and strength trends over 4 weeks to a year.
+- A front and back muscle map coloured by this week's sets; tapping a muscle opens that body part's trend and history.
+- Tracks body weight and measurements with a 7-day average.
+- Organises body parts, exercises and workouts, and archives instead of deleting so history is never lost.
+
+Built with Next.js 16, React 19 and Tailwind CSS on the frontend, Python FastAPI on the backend, Neon PostgreSQL, and Neon Auth for sign-in, all deployed on Vercel. The API verifies every user's token and keeps each user's data strictly separate.
+
+Code: github.com/pranoww/repforge
 
 ## jobscout
 

@@ -1,9 +1,8 @@
-// Root layout: fonts, page metadata and the shell shared by every page (intro, header, footer, smooth scroll, gray cat)
+// Root layout: fonts, page metadata and the shell shared by every page (intro, header, footer, gray cat)
 import { Host_Grotesk, IBM_Plex_Mono } from "next/font/google";
 import HelloLoader from "@/components/layout/HelloLoader";
 import SiteHeader from "@/components/layout/SiteHeader";
 import SiteFooter from "@/components/layout/SiteFooter";
-import SmoothScrollProvider from "@/components/layout/SmoothScrollProvider";
 import GrayCatOverlay from "@/components/cat/GrayCatOverlay";
 import { googleSiteVerification, personStructuredData, seo, siteUrl } from "@/content/siteMetadata";
 import "./globals.css";
@@ -38,13 +37,11 @@ export default function RootLayout({ children }) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personStructuredData) }} />
       </head>
       <body>
-        <SmoothScrollProvider>
-          <HelloLoader />
-          <SiteHeader />
-          {children}
-          <SiteFooter />
-          <GrayCatOverlay />
-        </SmoothScrollProvider>
+        <HelloLoader />
+        <SiteHeader />
+        {children}
+        <SiteFooter />
+        <GrayCatOverlay />
       </body>
     </html>
   );

@@ -35,10 +35,6 @@ html { scroll-padding-top: calc(var(--header-height) + 8px); }
 body { background: var(--bg); color: var(--ink); font-family: var(--font-host-grotesk), system-ui, sans-serif; font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
 
-/* Lenis smooth scrolling */
-html.lenis, html.lenis body { height: auto; }
-.lenis.lenis-smooth { scroll-behavior: auto !important; }
-
 @keyframes pulse-blue { 0% { box-shadow: 0 0 0 0 rgba(26, 47, 251, .45); } 100% { box-shadow: 0 0 0 14px rgba(26, 47, 251, 0); } }
 @keyframes pulse-lime { 0% { box-shadow: 0 0 0 0 rgba(193, 255, 0, .7); } 100% { box-shadow: 0 0 0 10px rgba(193, 255, 0, 0); } }
 @keyframes caret-blink { 50% { opacity: 0; } }

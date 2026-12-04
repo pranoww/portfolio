@@ -3,7 +3,7 @@ import HeroSection from "@/components/hero/HeroSection";
 import SelectedWorkSection from "@/components/work/SelectedWorkSection";
 import StatementBand from "@/components/band/StatementBand";
 import WhatIBuildSection from "@/components/build/WhatIBuildSection";
-import ExperienceSection from "@/components/experience/ExperienceSection";
+import JourneySection from "@/components/journey/JourneySection";
 import AboutSection from "@/components/about/AboutSection";
 import ContactSection from "@/components/contact/ContactSection";
 
@@ -14,7 +14,7 @@ export default function HomePage() {
       <SelectedWorkSection />
       <StatementBand />
       <WhatIBuildSection />
-      <ExperienceSection />
+      <JourneySection />
       <AboutSection />
       <ContactSection />
     </main>

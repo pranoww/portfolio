@@ -61,7 +61,7 @@ export default function WhatIBuildSection() {
   if (!isDesktop) {
     return (
       <section id="build" className="border-t border-line pb-0 pt-16">
-        <div className="mx-auto max-w-[1180px] px-5 sm:px-7">
+        <div className="mx-auto max-w-[1600px] px-5 sm:px-7 lg:px-12">
           <h2 className="mb-7 font-display text-[clamp(32px,4.2vw,56px)] font-semibold leading-[1.05] tracking-[-0.02em]">What I build</h2>
           <div
             ref={carouselRef}
@@ -91,7 +91,7 @@ export default function WhatIBuildSection() {
 
   return (
     <section id="build" className="border-t border-line">
-      <div ref={storyRef} className="relative mx-auto h-[420vh] max-w-[1180px] px-7">
+      <div ref={storyRef} className="relative mx-auto h-[420vh] max-w-[1600px] px-7 lg:px-12">
         <div className="sticky top-[var(--header-height)] grid h-[calc(100vh-var(--header-height))] grid-cols-[5fr_7fr] items-center gap-14">
           <div className="relative pl-[26px]">
             <span className="absolute bottom-1.5 left-0 top-1.5 w-0.5 rounded bg-line" />
