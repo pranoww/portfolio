@@ -8,7 +8,7 @@ RepForge is a mobile-first gym workout and body progress tracker, built for the 
 
 Why he built it: he wanted a workout log that is faster than a notes app at the gym, and progress charts that actually answer "am I getting stronger?".
 
-What it does (all built and working, live at repforge-khgz.vercel.app):
+What it does (all built and working, live at repforgeapp.vercel.app):
 - Logs workouts set by set (weight and reps), with last session's numbers already filled in for each exercise.
 - Repeats a previous workout in one tap, with steppers, quick picks and a rest timer to keep typing to a minimum.
 - Detects personal records automatically: heaviest weight, most reps, best estimated one-rep max and highest volume.

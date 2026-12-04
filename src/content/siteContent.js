@@ -56,7 +56,7 @@ export const projectList = [
     highlightList: ["Pre-filled sets and one-tap repeat", "Automatic personal records", "Muscle map and strength trends"],
     stack: ["Next.js", "FastAPI", "Neon Postgres", "Tailwind CSS"],
     githubUrl: "https://github.com/pranoww/repforge",
-    liveUrl: "https://repforge-khgz.vercel.app",
+    liveUrl: "https://repforgeapp.vercel.app",
     image: { src: "/projects/repforge-home.webp", width: 1280, height: 800, alt: "RepForge's home screen: start or repeat a workout, weekly stats, a muscle map coloured by this week's sets and recent personal records" },
     phoneImage: { src: "/projects/repforge-phone.webp", width: 390, height: 844, alt: "RepForge on a phone: the home screen with a large start-workout button and a bottom tab bar" },
   },

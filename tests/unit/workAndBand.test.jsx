@@ -9,7 +9,7 @@ beforeEach(() => {
 test('RepForge is the featured card, with its live app and both screenshots', () => {
   render(<SelectedWorkSection />);
   const repforgeCard = screen.getByRole('article', { name: 'RepForge' });
-  expect(within(repforgeCard).getByRole('link', { name: 'Open the app' })).toHaveAttribute('href', 'https://repforge-khgz.vercel.app');
+  expect(within(repforgeCard).getByRole('link', { name: 'Open the app' })).toHaveAttribute('href', 'https://repforgeapp.vercel.app');
   expect(within(repforgeCard).getByRole('link', { name: 'Code on GitHub' })).toHaveAttribute('href', 'https://github.com/pranoww/repforge');
   expect(within(repforgeCard).getAllByRole('img')).toHaveLength(2);
 });
